@@ -4,6 +4,7 @@
  */
 
 import { motion } from 'motion/react';
+import { Link } from 'react-router-dom';
 import { 
   Stethoscope, 
   HeartPulse, 
@@ -72,7 +73,7 @@ export default function Services() {
         <div className="max-w-3xl mb-16">
           <h1 className="text-5xl font-bold mb-6">Our Clinical Services</h1>
           <p className="text-xl text-gray-secondary leading-relaxed">
-            At Paed Medical Center, we offer a wide range of specialized medical services delivered by expert clinicians using state-of-the-art technology.
+            At Paed Medical Centre, we offer a wide range of specialized medical services delivered by expert clinicians using state-of-the-art technology.
           </p>
         </div>
 
@@ -131,9 +132,12 @@ export default function Services() {
           <p className="text-white/80 mb-10 max-w-2xl mx-auto text-lg">
             Our specialists are ready to help you. Book an appointment today and experience the highest standard of medical care in Kampala.
           </p>
-          <button className="bg-white text-brand px-10 py-4 rounded-xl font-bold text-lg hover:bg-surface-light transition-all active:scale-95 shadow-xl">
+          <Link 
+            to="/contact"
+            className="bg-white text-brand px-10 py-4 rounded-xl font-bold text-lg hover:bg-surface-light transition-all active:scale-95 shadow-xl inline-block"
+          >
             Book Appointment Now
-          </button>
+          </Link>
         </div>
       </div>
     </div>

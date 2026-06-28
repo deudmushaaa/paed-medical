@@ -30,7 +30,7 @@ export default function Home() {
             className="max-w-2xl glass-card"
           >
             <span className="inline-block px-3 py-1 bg-brand/20 text-brand-light text-xs font-bold uppercase tracking-widest rounded-full mb-6 border border-brand/30">
-              Welcome to Paed Medical
+              Welcome to Paed Medical Centre
             </span>
             <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-[1.1]">
               Expert Pediatric & Specialized Care in the Heart of Kampala.
@@ -113,10 +113,13 @@ export default function Home() {
               className="relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl"
             >
               <img 
-                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=800&h=1000" 
+                src="https://drive.google.com/uc?export=view&id=1AqVJ1PdpUg4yC22nOfyyEFEVE334qZLi" 
                 alt="Dr. Mugalu Jamil" 
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
+                onError={(e) => {
+                  (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1566492031773-4f4e44671857?auto=format&fit=crop&q=80&w=800&h=1000";
+                }}
               />
               <div className="absolute bottom-8 left-8 right-8 glass-card py-6">
                 <p className="font-bold text-xl mb-1">Dr. Mugalu Jamil</p>
@@ -130,12 +133,12 @@ export default function Home() {
               viewport={{ once: true }}
             >
               <span className="text-brand font-bold uppercase tracking-widest text-xs mb-4 block">Our Story</span>
-              <h2 className="text-4xl font-bold mb-8 leading-tight">Dedicated to Pediatric Excellence Since 2010.</h2>
+              <h2 className="text-4xl font-bold mb-8 leading-tight">Dedicated to Pediatric Excellence Since 2016.</h2>
               <p className="text-gray-secondary text-lg leading-relaxed mb-6">
-                Paed Medical Center was founded with a single mission: to provide world-class pediatric care that is accessible to families in Kampala. 
+                Paed Medical Centre was founded with a single mission: to provide world-class pediatric care that is accessible to families in Kampala. 
               </p>
               <p className="text-gray-secondary text-lg leading-relaxed mb-10">
-                Over the past decade, we have grown from a small clinic into a multi-specialty center, but our core values of compassion, integrity, and clinical excellence remain unchanged.
+                Over the past decade, we have grown from a small clinic into a multi-specialty centre, but our core values of compassion, integrity, and clinical excellence remain unchanged.
               </p>
               <Link to="/about" className="airbnb-button-primary inline-block">
                 Read Full Story
@@ -157,14 +160,14 @@ export default function Home() {
             {/* Kyebando Branch */}
             <div className="airbnb-card overflow-hidden h-[450px] relative">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.0663810175242!2d32.58220101008547!3d0.3595152639579414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dba5f87f75835%3A0xfccefba6a41211d2!2sPaed%20Medical%20Center!5e1!3m2!1sen!2sug!4v1775723793931!5m2!1sen!2sug" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.0663810175242!2d32.58220101008547!3d0.3595152639579414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dba5f87f75835%3A0xfccefba6a41211d2!2sPaed+Medical+Centre!5e1!3m2!1sen!2sug!4v1775723793931!5m2!1sen!2sug" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
                 allowFullScreen={true} 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Paed Medical Center Kyebando Branch"
+                title="Paed Medical Centre Kyebando Branch"
               ></iframe>
               
               <div className="absolute bottom-6 left-6 right-6 glass-card !bg-near-black/80 text-white p-5 shadow-2xl">
@@ -205,7 +208,7 @@ export default function Home() {
                 allowFullScreen={true} 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Paed Medical Center Wakiso Branch"
+                title="Paed Medical Centre Wakiso Branch"
               ></iframe>
               
               <div className="absolute bottom-6 left-6 right-6 glass-card !bg-near-black/80 text-white p-5 shadow-2xl">

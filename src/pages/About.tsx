@@ -31,11 +31,11 @@ export default function About() {
   ];
 
   const timeline = [
-    { year: '2010', event: 'Paed Medical Center founded by Dr. Mugalu Jamil in central Kampala.' },
-    { year: '2014', event: 'Expanded services to include Dental and General Medicine.' },
-    { year: '2018', event: 'Opened our second branch in Kawempe to serve Northern Kampala.' },
-    { year: '2022', event: 'Introduced specialized Neurology and Cardiology departments.' },
-    { year: '2026', event: 'Celebrating 16 years of excellence in healthcare.' }
+    { year: '2016', event: 'Paed Medical Centre founded by Dr. Mugalu Jamil in central Kampala.' },
+    { year: '2018', event: 'Expanded services to include Dental and General Medicine.' },
+    { year: '2020', event: 'Opened our second branch in Wakiso to serve the community.' },
+    { year: '2023', event: 'Introduced specialized Neurology and Cardiology departments.' },
+    { year: '2026', event: 'Celebrating a decade of excellence in healthcare.' }
   ];
 
   return (
@@ -53,7 +53,7 @@ export default function About() {
               A Legacy of <span className="text-brand">Healing</span> and Hope.
             </h1>
             <p className="text-xl text-gray-400 leading-relaxed">
-              Founded on the principles of compassion and excellence, Paed Medical Center has been a pillar of the Kampala healthcare system for over 15 years.
+              Founded on the principles of compassion and excellence, Paed Medical Centre has been a pillar of the Kampala healthcare system since 2016.
             </p>
           </motion.div>
         </div>
@@ -67,10 +67,10 @@ export default function About() {
               <h2 className="text-3xl font-bold mb-8">Message from our Founder</h2>
               <div className="space-y-6 text-lg text-gray-secondary leading-relaxed italic">
                 <p>
-                  "When I started Paed Medical Center, my goal was simple: to create a place where every child receives the same level of care I would want for my own children."
+                  "When I started Paed Medical Centre, my goal was simple: to create a place where every child receives the same level of care I would want for my own children."
                 </p>
                 <p>
-                  "Today, as we have grown into a multi-specialty center, that mission remains our guiding light. We are not just treating symptoms; we are caring for people."
+                  "Today, as we have grown into a multi-specialty centre, that mission remains our guiding light. We are not just treating symptoms; we are caring for people."
                 </p>
               </div>
               <div className="mt-10">
@@ -81,10 +81,13 @@ export default function About() {
             <div className="order-1 lg:order-2">
               <div className="airbnb-card p-4 rotate-2 hover:rotate-0 transition-transform duration-500">
                 <img 
-                  src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=800&h=800" 
+                  src="/jamilmugalu.png" 
                   alt="Dr. Mugalu Jamil" 
                   className="rounded-2xl w-full aspect-square object-cover"
                   referrerPolicy="no-referrer"
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1566492031773-4f4e44671857?auto=format&fit=crop&q=80&w=800&h=800";
+                  }}
                 />
               </div>
             </div>

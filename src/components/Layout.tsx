@@ -50,7 +50,7 @@ export default function Layout({ children }: LayoutProps) {
             </div>
             <div className="flex flex-col">
               <span className="text-near-black font-bold text-xl leading-none tracking-tight">PAED</span>
-              <span className="text-brand font-medium text-xs tracking-widest uppercase">Medical Center</span>
+              <span className="text-brand font-medium text-xs tracking-widest uppercase">Medical Centre</span>
             </div>
           </Link>
 
@@ -132,10 +132,10 @@ export default function Layout({ children }: LayoutProps) {
                 <div className="w-8 h-8 bg-brand rounded-lg flex items-center justify-center text-white">
                   <HeartPulse size={20} />
                 </div>
-                <span className="font-bold text-xl tracking-tight">PAED MEDICAL</span>
+                <span className="font-bold text-xl tracking-tight">PAED MEDICAL CENTRE</span>
               </div>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Expert Pediatric & Specialized Care in the Heart of Kampala. Providing compassionate healthcare for your family since 2010.
+                Expert Pediatric & Specialized Care in the Heart of Kampala. Providing compassionate healthcare for your family since 2016.
               </p>
             </div>
 
@@ -162,7 +162,14 @@ export default function Layout({ children }: LayoutProps) {
                   <p className="text-xs text-gray-400">Daily: 8am - 10pm</p>
                   <p className="text-xs text-brand-light font-medium">24/7 Emergency Care</p>
                 </div>
-                <button className="text-xs font-semibold underline hover:text-brand transition-colors">Get Directions</button>
+                <a 
+                  href="https://maps.google.com/?q=Paed+Medical+Centre+Kyebando" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold underline hover:text-brand transition-colors inline-block"
+                >
+                  Get Directions
+                </a>
               </div>
             </div>
 
@@ -183,7 +190,14 @@ export default function Layout({ children }: LayoutProps) {
                   <p className="text-xs text-gray-400">Daily: 8am - 10pm</p>
                   <p className="text-xs text-brand-light font-medium">24/7 Emergency Care</p>
                 </div>
-                <button className="text-xs font-semibold underline hover:text-brand transition-colors">Get Directions</button>
+                <a 
+                  href="https://maps.google.com/?q=PAED+MEDICAL+CENTRE+WAKISO+BRANCH" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold underline hover:text-brand transition-colors inline-block"
+                >
+                  Get Directions
+                </a>
               </div>
             </div>
 
@@ -200,7 +214,7 @@ export default function Layout({ children }: LayoutProps) {
           </div>
 
           <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
-            <p>© 2026 Paed Medical Center. All rights reserved.</p>
+            <p>© 2026 Paed Medical Centre. All rights reserved.</p>
             <div className="flex items-center gap-6">
               <span className="hover:text-white cursor-pointer">Privacy Policy</span>
               <span className="hover:text-white cursor-pointer">Terms of Service</span>

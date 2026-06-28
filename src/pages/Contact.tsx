@@ -15,7 +15,7 @@ export default function Contact() {
       phone: '+256 703 919 679 / 039 4896096',
       email: 'kyebando@paedmedical.com',
       hours: 'Daily: 8am - 10pm (24/7 for Emergencies)',
-      embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.0663810175242!2d32.58220101008547!3d0.3595152639579414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dba5f87f75835%3A0xfccefba6a41211d2!2sPaed%20Medical%20Center!5e1!3m2!1sen!2sug!4v1775723793931!5m2!1sen!2sug'
+      embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.0663810175242!2d32.58220101008547!3d0.3595152639579414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dba5f87f75835%3A0xfccefba6a41211d2!2sPaed+Medical+Centre!5e1!3m2!1sen!2sug!4v1775723793931!5m2!1sen!2sug'
     },
     {
       id: 'branch-b',
@@ -106,8 +106,20 @@ export default function Contact() {
                 </div>
                 
                 <div className="mt-10 flex gap-4">
-                  <button className="flex-1 airbnb-button-primary">Get Directions</button>
-                  <button className="flex-1 px-6 py-3 rounded-xl font-bold border border-gray-300 hover:bg-gray-50 transition-colors">Call Now</button>
+                  <a 
+                    href={branch.id === 'branch-a' ? "https://maps.google.com/?q=Paed+Medical+Centre+Kyebando" : "https://maps.google.com/?q=PAED+MEDICAL+CENTRE+WAKISO+BRANCH"} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="flex-1 airbnb-button-primary text-center"
+                  >
+                    Get Directions
+                  </a>
+                  <a 
+                    href={`tel:${branch.phone.split('/')[0].trim().replace(/\s/g, '')}`} 
+                    className="flex-1 px-6 py-3 rounded-xl font-bold border border-gray-300 hover:bg-gray-50 transition-colors text-center"
+                  >
+                    Call Now
+                  </a>
                 </div>
               </div>
             </motion.div>
