@@ -118,7 +118,7 @@ export default function Home() {
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1566492031773-4f4e44671857?auto=format&fit=crop&q=80&w=800&h=1000";
+                  (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=800&h=800";
                 }}
               />
               <div className="absolute bottom-8 left-8 right-8 glass-card py-6">
