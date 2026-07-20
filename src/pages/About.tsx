@@ -81,13 +81,9 @@ export default function About() {
             <div className="order-1 lg:order-2">
               <div className="airbnb-card p-4 rotate-2 hover:rotate-0 transition-transform duration-500">
                 <img 
-                  src="https://drive.google.com/uc?export=view&id=1AqVJ1PdpUg4yC22nOfyyEFEVE334qZLi" 
+                  src="/dr-mugalu.png" 
                   alt="Dr. Mugalu Jamil" 
                   className="rounded-2xl w-full aspect-square object-cover"
-                  referrerPolicy="no-referrer"
-                  onError={(e) => {
-                    (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=800&h=800";
-                  }}
                 />
               </div>
             </div>
