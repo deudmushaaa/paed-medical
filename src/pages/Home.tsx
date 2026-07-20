@@ -14,10 +14,9 @@ export default function Home() {
       <section className="relative h-[85vh] min-h-[600px] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://picsum.photos/seed/hospital-interior/1920/1080" 
+            src="/hero-picture.png" 
             alt="Hospital Interior" 
             className="w-full h-full object-cover"
-            referrerPolicy="no-referrer"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent" />
         </div>
@@ -113,13 +112,9 @@ export default function Home() {
               className="relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl"
             >
               <img 
-                src="https://drive.google.com/uc?export=view&id=1AqVJ1PdpUg4yC22nOfyyEFEVE334qZLi" 
+                src="/dr-mugalu.png" 
                 alt="Dr. Mugalu Jamil" 
                 className="w-full h-full object-cover"
-                referrerPolicy="no-referrer"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=800&h=800";
-                }}
               />
               <div className="absolute bottom-8 left-8 right-8 glass-card py-6">
                 <p className="font-bold text-xl mb-1">Dr. Mugalu Jamil</p>
